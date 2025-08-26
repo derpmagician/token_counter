@@ -1,0 +1,1 @@
+El procesamiento de lenguaje natural (PLN) utiliza algoritmos avanzados para analizar y comprender texto humano. Los tokenizadores dividen oraciones en unidades más pequeñas llamadas tokens. Diferentes métodos como BPE, WordPiece y SentencePiece ofrecen distintas ventajas según el contexto específico.

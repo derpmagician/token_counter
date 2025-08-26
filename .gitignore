@@ -1,0 +1,63 @@
+# Entornos virtuales de Python
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+
+# Archivos de SentencePiece (generados automáticamente)
+sp_auto.model
+sp_auto.vocab
+*.model
+*.vocab
+
+# Archivos de prueba temporales
+temp_*.txt
+test_output/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Logs
+*.log
+logs/
+
+# Archivos de configuración local
+config.local.py
+settings.local.py

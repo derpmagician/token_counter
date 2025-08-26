@@ -1,0 +1,26 @@
+El aprendizaje automático (machine learning) es una disciplina científica del ámbito de la inteligencia artificial que crea sistemas que aprenden automáticamente. Aprender en este contexto quiere decir identificar patrones complejos en millones de datos. La máquina que realmente aprende es un algoritmo que revisa los datos y es capaz de predecir comportamientos futuros.
+
+Los algoritmos de aprendizaje automático se pueden clasificar en tres tipos principales:
+
+1. Aprendizaje supervisado: Se entrena con datos etiquetados
+2. Aprendizaje no supervisado: Encuentra patrones en datos sin etiquetar  
+3. Aprendizaje por refuerzo: Aprende mediante recompensas y castigos
+
+Natural Language Processing (NLP) is a subfield of linguistics, computer science, and artificial intelligence concerned with the interactions between computers and human language. In particular, how to program computers to process and analyze large amounts of natural language data.
+
+The history of NLP generally started in the 1950s, although work can be found from earlier periods. In 1950, Alan Turing published an article titled "Computing Machinery and Intelligence" which proposed what is now called the Turing test as a criterion of intelligence.
+
+Modern deep learning techniques have revolutionized NLP. Transformer models like BERT, GPT, and T5 have achieved state-of-the-art results on many NLP tasks including:
+- Text classification
+- Named entity recognition  
+- Question answering
+- Text summarization
+- Machine translation
+
+Tokenization is a fundamental preprocessing step in NLP that involves breaking down text into smaller units called tokens. Different tokenization strategies include:
+• Word-level tokenization
+• Subword tokenization (BPE, WordPiece, SentencePiece)
+• Character-level tokenization
+• Byte-level tokenization
+
+El futuro del PLN incluye modelos multilingües más sofisticados, mejor comprensión del contexto, y capacidades de razonamiento más avanzadas. Los desafíos actuales incluyen sesgos en los datos, explicabilidad de los modelos, y eficiencia computacional.
